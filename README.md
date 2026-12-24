@@ -1,6 +1,6 @@
 # A City of Galaxies: Abell 3128 Through the Eyes of Roman
 
-![False-colour Roman mosaic of the galaxy cluster Abell 3128](abell3128_roman.jpg)
+![False-colour Roman mosaic of the galaxy cluster Abell 3128](Abell3128_Roman_final_Mosaic.jpg)
 
 A colour mosaic of the galaxy cluster Abell 3128, made from public Level 3 images taken by the Wide Field Instrument on NASA's Nancy Grace Roman Space Telescope in October 2026.
 
