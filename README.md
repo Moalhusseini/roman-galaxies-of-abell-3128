@@ -40,5 +40,7 @@ Available on request.
 ## Credits
 
 Data: NASA, STScI. Star catalogue: ESA/Gaia/DPAC. 
+
 Mosaic and image processing: Mohammed Alhusseini. 
+
 This is an independent student project and is not affiliated with or endorsed by NASA.
